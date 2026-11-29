@@ -15,9 +15,9 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 ### 📊 Development Statistics | 开发统计
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C817%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C820%20hrs%2024%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-415%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-418%20hrs%2011%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               15 hrs 42 mins      ███████████████████░░░░░░   77.75 % 
-Other                    1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
-SQL                      52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
-Prisma                   41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
-Text                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+TypeScript               17 hrs 44 mins      ███████████████████░░░░░░   76.36 % 
+Other                    1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+Prisma                   1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+JSON                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
+SQL                      52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
 
 🔥 Editors: 
-Cursor                   16 hrs 44 mins      █████████████████████░░░░   82.90 % 
-Codex Vscode             2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
-Cursor Agent             1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
+Cursor                   19 hrs 42 mins      █████████████████████░░░░   84.82 % 
+Codex Vscode             2 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+Cursor Agent             1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
 
 💻 Operating System: 
-Mac                      20 hrs 12 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 20 mins (85.85%)
+⏱ AI Coding Time: 20 hrs 3 mins (86.28%)
 
-✍️ 1,763 lines written by AI, 325 lines written by hand (84.43% AI-written)
+✍️ 1,763 lines written by AI, 376 lines written by hand (82.42% AI-written)
 
-🔤 4,757,337 Input Tokens, 416,742 Output Tokens
+🔤 5,098,819 Input Tokens, 533,829 Output Tokens
 
-💵 $39.10 Estimated AI Cost This Week
+💵 $39.90 Estimated AI Cost This Week
 
-🧠 60 AI Sessions, 245 AI Prompts
+🧠 72 AI Sessions, 283 AI Prompts
 
-GPT                      1,560 lines         ███████████████████░░░░░░   77.88 % 
-Grok                     443 lines           ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
+GPT                      1,560 lines         ███████████████████░░░░░░   77.84 % 
+Grok                     444 lines           ██████░░░░░░░░░░░░░░░░░░░   22.16 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 84.43% of written lines came from AI
-📄 Detailed Prompter — average 994 characters per prompt
+🤖 AI-Driven — 82.42% of written lines came from AI
+📄 Detailed Prompter — average 973 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 24.56% of changed lines were hand-edited
+🚀 High AI Trust — 26.16% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 02:11:28 UTC
+ Last Updated on 29/11/2026 02:12:22 UTC
 <!--END_SECTION:waka-->
 
 ---
