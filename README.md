@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               17 hrs 44 mins      ███████████████████░░░░░░   76.36 % 
-Other                    1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
-Prisma                   1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-JSON                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
-SQL                      52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+TypeScript               16 hrs 50 mins      ███████████████████░░░░░░   75.35 % 
+Other                    1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Prisma                   54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+JSON                     53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+SQL                      52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
 
 🔥 Editors: 
-Cursor                   19 hrs 42 mins      █████████████████████░░░░   84.82 % 
-Codex Vscode             2 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-Cursor Agent             1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
+Cursor                   18 hrs 44 mins      █████████████████████░░░░   83.89 % 
+Codex Vscode             2 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
+Cursor Agent             1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
 
 💻 Operating System: 
-Mac                      23 hrs 14 mins      █████████████████████████   100.00 % 
+Mac                      22 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 3 mins (86.28%)
+⏱ AI Coding Time: 18 hrs 39 mins (83.46%)
 
-✍️ 1,763 lines written by AI, 376 lines written by hand (82.42% AI-written)
+✍️ 1,093 lines written by AI, 400 lines written by hand (73.21% AI-written)
 
-🔤 5,098,819 Input Tokens, 533,829 Output Tokens
+🔤 4,551,363 Input Tokens, 501,303 Output Tokens
 
-💵 $39.90 Estimated AI Cost This Week
+💵 $26.65 Estimated AI Cost This Week
 
-🧠 72 AI Sessions, 283 AI Prompts
+🧠 63 AI Sessions, 243 AI Prompts
 
-GPT                      1,560 lines         ███████████████████░░░░░░   77.84 % 
-Grok                     444 lines           ██████░░░░░░░░░░░░░░░░░░░   22.16 % 
+GPT                      832 lines           ████████████████░░░░░░░░░   65.20 % 
+Grok                     444 lines           █████████░░░░░░░░░░░░░░░░   34.80 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 82.42% of written lines came from AI
-📄 Detailed Prompter — average 973 characters per prompt
+🤖 AI-Driven — 73.21% of written lines came from AI
+📄 Detailed Prompter — average 723 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 26.16% of changed lines were hand-edited
+🚀 High AI Trust — 36.61% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 02:11:56 UTC
+ Last Updated on 01/12/2026 02:14:20 UTC
 <!--END_SECTION:waka-->
 
 ---
