@@ -39,48 +39,49 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               13 hrs 41 mins      ████████████████░░░░░░░░░   65.59 % 
-JSON                     2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
-Bash                     2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
-Prisma                   34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
-SQL                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
+TypeScript               13 hrs 44 mins      ████████████████░░░░░░░░░   64.09 % 
+JSON                     2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Bash                     2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
+Prisma                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
+SQL                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 🔥 Editors: 
-Cursor                   18 hrs 14 mins      ██████████████████████░░░   87.41 % 
-Antigravity Desktop      1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
-Codex Vscode             38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
-Cursor Agent             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+Cursor                   19 hrs 25 mins      ███████████████████████░░   90.59 % 
+Antigravity Desktop      1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
+Cursor Agent             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 💻 Operating System: 
-Mac                      20 hrs 52 mins      █████████████████████████   100.00 % 
+Mac                      21 hrs 26 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 40 mins (84.68%)
+⏱ AI Coding Time: 18 hrs 32 mins (86.45%)
 
-✍️ 85 lines written by AI, 458 lines written by hand (15.65% AI-written)
+✍️ 85 lines written by AI, 776 lines written by hand (9.87% AI-written)
 
-🔤 2,450,584 Input Tokens, 307,973 Output Tokens
+🔤 2,227,706 Input Tokens, 226,432 Output Tokens
 
-💵 $8.30 Estimated AI Cost This Week
+💵 $8.96 Estimated AI Cost This Week
 
-🧠 48 AI Sessions, 259 AI Prompts
+🧠 51 AI Sessions, 313 AI Prompts
 
 Grok                     97 lines            █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 15.65% of written lines came from AI
-📝 Concise Prompter — average 393 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 87.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 9.87% of written lines came from AI
+📝 Concise Prompter — average 282 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 91.74% of changed lines were hand-edited
 ```
 
 
- Last Updated on 07/12/2026 02:12:18 UTC
+ Last Updated on 08/12/2026 02:12:26 UTC
 <!--END_SECTION:waka-->
 
 ---
