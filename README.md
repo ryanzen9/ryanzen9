@@ -15,9 +15,9 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 ### 📊 Development Statistics | 开发统计
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C843%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C847%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-438%20hrs%2034%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-441%20hrs%2038%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -39,49 +39,46 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               13 hrs 44 mins      ████████████████░░░░░░░░░   64.09 % 
-JSON                     2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
-Bash                     2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
-Prisma                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
-SQL                      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+TypeScript               15 hrs 18 mins      ██████████████████░░░░░░░   70.97 % 
+Bash                     2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+JSON                     1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+YAML                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+SQL                      25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
 
 🔥 Editors: 
-Cursor                   19 hrs 25 mins      ███████████████████████░░   90.59 % 
-Antigravity Desktop      1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
-Cursor Agent             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
-Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Cursor                   20 hrs 10 mins      ███████████████████████░░   93.60 % 
+Antigravity Desktop      1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
 
 💻 Operating System: 
-Mac                      21 hrs 26 mins      █████████████████████████   100.00 % 
+Mac                      21 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 32 mins (86.45%)
+⏱ AI Coding Time: 18 hrs 53 mins (87.65%)
 
-✍️ 85 lines written by AI, 776 lines written by hand (9.87% AI-written)
+✍️ 615 lines written by AI, 720 lines written by hand (46.07% AI-written)
 
-🔤 2,227,706 Input Tokens, 226,432 Output Tokens
+🔤 2,177,486 Input Tokens, 173,861 Output Tokens
 
-💵 $8.96 Estimated AI Cost This Week
+💵 $9.01 Estimated AI Cost This Week
 
-🧠 51 AI Sessions, 313 AI Prompts
+🧠 50 AI Sessions, 330 AI Prompts
 
-Grok                     97 lines            █████████████████████████   100.00 % 
+Grok                     648 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 9.87% of written lines came from AI
-📝 Concise Prompter — average 282 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 91.74% of changed lines were hand-edited
+⚖️ Balanced with AI — 46.07% of written lines came from AI
+📝 Concise Prompter — average 257 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🔍 Hands-On Reviewer — 61.01% of changed lines were hand-edited
 ```
 
 
- Last Updated on 08/12/2026 02:12:26 UTC
+ Last Updated on 09/12/2026 02:12:11 UTC
 <!--END_SECTION:waka-->
 
 ---
