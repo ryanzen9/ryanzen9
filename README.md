@@ -39,46 +39,45 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               17 hrs              ██████████████████░░░░░░░   72.89 % 
-Bash                     1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
-JSON                     1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
-SQL                      1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
+TypeScript               14 hrs 18 mins      ██████████████████░░░░░░░   70.33 % 
+Bash                     1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+SQL                      1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+JSON                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+YAML                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
 
 🔥 Editors: 
-Cursor                   23 hrs 17 mins      █████████████████████████   99.79 % 
-Antigravity Desktop      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+Cursor                   20 hrs 7 mins       █████████████████████████   98.90 % 
+Antigravity Desktop      13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 
 💻 Operating System: 
-Mac                      23 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      20 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 45 mins (88.94%)
+⏱ AI Coding Time: 18 hrs 15 mins (89.72%)
 
-✍️ 531 lines written by AI, 1,410 lines written by hand (27.36% AI-written)
+✍️ 531 lines written by AI, 1,063 lines written by hand (33.31% AI-written)
 
-🔤 2,752,596 Input Tokens, 359,403 Output Tokens
+🔤 2,807,334 Input Tokens, 417,073 Output Tokens
 
-💵 $13.32 Estimated AI Cost This Week
+💵 $14.34 Estimated AI Cost This Week
 
-🧠 60 AI Sessions, 364 AI Prompts
+🧠 53 AI Sessions, 291 AI Prompts
 
 Grok                     576 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 27.36% of written lines came from AI
-📝 Concise Prompter — average 201 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 73.9% of changed lines were hand-edited
+⚖️ Balanced with AI — 33.31% of written lines came from AI
+📝 Concise Prompter — average 234 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 66.88% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 02:12:44 UTC
+ Last Updated on 15/12/2026 02:12:59 UTC
 <!--END_SECTION:waka-->
 
 ---
