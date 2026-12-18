@@ -15,9 +15,9 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 ### 📊 Development Statistics | 开发统计
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C873%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C877%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-464%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-468%20hrs%2045%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -39,50 +39,50 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               13 hrs 41 mins      ███████████████░░░░░░░░░░   61.42 % 
-Bash                     1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-JSON                     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
-Prisma                   1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-SQL                      1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
+TypeScript               14 hrs 59 mins      ████████████████░░░░░░░░░   64.20 % 
+Bash                     2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+JSON                     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
+Prisma                   1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Other                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
 
 🔥 Editors: 
-Cursor                   11 hrs 43 mins      █████████████░░░░░░░░░░░░   52.57 % 
-VS Code                  8 hrs 29 mins       ██████████░░░░░░░░░░░░░░░   38.06 % 
-Codex Vscode             1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
-Antigravity Desktop      31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
-Opencode Cli             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
+VS Code                  12 hrs 42 mins      ██████████████░░░░░░░░░░░   54.38 % 
+Cursor                   6 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   28.25 % 
+Codex Vscode             2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
+Antigravity Desktop      46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Opencode Cli             17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
 
 💻 Operating System: 
-Mac                      22 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 hrs 39 mins (88.18%)
+⏱ AI Coding Time: 19 hrs 33 mins (83.74%)
 
-✍️ 194 lines written by AI, 1,027 lines written by hand (15.89% AI-written)
+✍️ 304 lines written by AI, 231 lines written by hand (56.82% AI-written)
 
-🔤 3,881,894 Input Tokens, 519,783 Output Tokens
+🔤 4,792,297 Input Tokens, 647,480 Output Tokens
 
-💵 $75.95 Estimated AI Cost This Week
+💵 $113.82 Estimated AI Cost This Week
 
-🧠 62 AI Sessions, 354 AI Prompts
+🧠 57 AI Sessions, 344 AI Prompts
 
-GPT                      195 lines           ██████████████████████░░░   88.64 % 
-Grok                     25 lines            ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      306 lines           ███████████████████████░░   93.29 % 
+Grok                     22 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 15.89% of written lines came from AI
-📄 Detailed Prompter — average 544 characters per prompt
+⚖️ Balanced with AI — 56.82% of written lines came from AI
+📄 Detailed Prompter — average 611 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 83.81% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 61.14% of changed lines were hand-edited
 ```
 
 
- Last Updated on 17/12/2026 02:11:01 UTC
+ Last Updated on 18/12/2026 02:10:51 UTC
 <!--END_SECTION:waka-->
 
 ---
