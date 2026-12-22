@@ -39,49 +39,49 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               12 hrs 16 mins      ██████████████░░░░░░░░░░░   57.64 % 
-Other                    2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
-Bash                     1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
-JSON                     1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
-Prisma                   1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
+TypeScript               15 hrs 7 mins       ███████████████░░░░░░░░░░   58.60 % 
+JSON                     2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
+Bash                     2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Other                    2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
+Prisma                   1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 2 mins       ██████████████████░░░░░░░   70.67 % 
-Codex Vscode             4 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
-Antigravity Desktop      46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
-Cursor                   24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
-Opencode Cli             17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
+VS Code                  18 hrs 34 mins      ██████████████████░░░░░░░   71.96 % 
+Codex Vscode             5 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   22.73 % 
+Antigravity Desktop      46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.97 % 
+Opencode Cli             17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+Cursor                   16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
 
 💻 Operating System: 
-Mac                      21 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      25 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 23 mins (76.97%)
+⏱ AI Coding Time: 19 hrs 16 mins (74.67%)
 
-✍️ 304 lines written by AI, 228 lines written by hand (57.14% AI-written)
+✍️ 307 lines written by AI, 428 lines written by hand (41.77% AI-written)
 
-🔤 4,724,159 Input Tokens, 662,096 Output Tokens
+🔤 5,100,691 Input Tokens, 711,820 Output Tokens
 
-💵 $133.23 Estimated AI Cost This Week
+💵 $156.26 Estimated AI Cost This Week
 
-🧠 47 AI Sessions, 283 AI Prompts
+🧠 54 AI Sessions, 322 AI Prompts
 
-GPT                      307 lines           █████████████████████████   100.00 % 
+GPT                      313 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 57.14% of written lines came from AI
-📄 Detailed Prompter — average 768 characters per prompt
+⚖️ Balanced with AI — 41.77% of written lines came from AI
+📄 Detailed Prompter — average 916 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 62.74% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 75.89% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 02:11:18 UTC
+ Last Updated on 22/12/2026 02:10:45 UTC
 <!--END_SECTION:waka-->
 
 ---
