@@ -15,19 +15,19 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 ### 📊 Development Statistics | 开发统计
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C897%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C900%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-485%20hrs%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-492%20hrs%201%20min-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.52%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.05%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 29.0 kB Used in GitHub's Storage 
+> 📦 29.1 kB Used in GitHub's Storage 
  > 
-> 🏆 731 Contributions in the Year 2026
+> 🏆 792 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-TypeScript               6 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   32.73 % 
-Other                    6 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   31.76 % 
-JSON                     2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.95 % 
-Bash                     2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
-Markdown                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+Other                    8 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   38.40 % 
+TypeScript               7 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   30.15 % 
+JSON                     2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+Bash                     2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+Markdown                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 47 mins      ████████████████░░░░░░░░░   62.02 % 
-Codex Vscode             6 hrs 26 mins       ████████░░░░░░░░░░░░░░░░░   31.19 % 
-Opencode Cli             1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
-OpenCode                 15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+VS Code                  14 hrs 16 mins      ███████████████░░░░░░░░░░   61.31 % 
+Codex Vscode             7 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   30.88 % 
+Opencode Cli             1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+OpenCode                 15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 
 💻 Operating System: 
-Mac                      20 hrs 37 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 1 min (77.68%)
+⏱ AI Coding Time: 18 hrs 41 mins (80.23%)
 
-✍️ 6 lines written by AI, 581 lines written by hand (1.02% AI-written)
+✍️ 27 lines written by AI, 581 lines written by hand (4.44% AI-written)
 
-🔤 5,877,227 Input Tokens, 957,863 Output Tokens
+🔤 8,507,493 Input Tokens, 1,527,841 Output Tokens
 
-💵 $299.37 Estimated AI Cost This Week
+💵 $704.88 Estimated AI Cost This Week
 
-🧠 51 AI Sessions, 231 AI Prompts
+🧠 62 AI Sessions, 269 AI Prompts
 
-GPT                      48 lines            █████████████████████████   100.00 % 
+GPT                      76 lines            █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 1.02% of written lines came from AI
-📄 Detailed Prompter — average 1,409 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 95.4% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 4.44% of written lines came from AI
+📄 Detailed Prompter — average 1,266 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 92.91% of changed lines were hand-edited
 ```
 
 
- Last Updated on 26/12/2026 02:11:15 UTC
+ Last Updated on 27/12/2026 03:04:55 UTC
 <!--END_SECTION:waka-->
 
 ---
