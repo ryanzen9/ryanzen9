@@ -17,21 +17,21 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C900%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-494%20hrs%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-495%20hrs%2058%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.14%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.02%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 29.1 kB Used in GitHub's Storage 
+> 📦 29.4 kB Used in GitHub's Storage 
  > 
-> 🏆 798 Contributions in the Year 2026
+> 🏆 817 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 43 Public Repositories 
+> 📜 44 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-Other                    8 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   38.40 % 
-TypeScript               7 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   30.15 % 
-JSON                     2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
-Bash                     2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
-Markdown                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Other                    11 hrs 28 mins      ████████████░░░░░░░░░░░░░   47.51 % 
+TypeScript               6 hrs               ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
+Bash                     2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
+JSON                     1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
+Markdown                 1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
 
 🔥 Editors: 
-VS Code                  14 hrs 16 mins      ███████████████░░░░░░░░░░   61.31 % 
-Codex Vscode             7 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   30.88 % 
-Opencode Cli             1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
-OpenCode                 15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+VS Code                  13 hrs 58 mins      ██████████████░░░░░░░░░░░   57.86 % 
+Codex Vscode             6 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   28.98 % 
+Opencode Cli             2 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+OpenCode                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
 
 💻 Operating System: 
-Mac                      23 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      24 hrs 8 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 41 mins (80.23%)
+⏱ AI Coding Time: 20 hrs 29 mins (84.89%)
 
-✍️ 27 lines written by AI, 581 lines written by hand (4.44% AI-written)
+✍️ 24 lines written by AI, 398 lines written by hand (5.69% AI-written)
 
-🔤 8,507,493 Input Tokens, 1,527,841 Output Tokens
+🔤 11,140,494 Input Tokens, 1,943,761 Output Tokens
 
-💵 $704.88 Estimated AI Cost This Week
+💵 $959.81 Estimated AI Cost This Week
 
-🧠 62 AI Sessions, 269 AI Prompts
+🧠 73 AI Sessions, 308 AI Prompts
 
-GPT                      76 lines            █████████████████████████   100.00 % 
+GPT                      74 lines            █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 4.44% of written lines came from AI
-📄 Detailed Prompter — average 1,266 characters per prompt
+🧑‍💻 Mostly Hands-On — 5.69% of written lines came from AI
+📄 Detailed Prompter — average 1,131 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 92.91% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 88.38% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/12/2026 03:05:33 UTC
+ Last Updated on 29/12/2026 03:10:39 UTC
 <!--END_SECTION:waka-->
 
 ---
