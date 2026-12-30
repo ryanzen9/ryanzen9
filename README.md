@@ -15,9 +15,9 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 ### 📊 Development Statistics | 开发统计
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C900%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C903%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-495%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-500%20hrs%2052%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -27,7 +27,7 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 > 📦 29.4 kB Used in GitHub's Storage 
  > 
-> 🏆 817 Contributions in the Year 2026
+> 🏆 819 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-Other                    11 hrs 28 mins      ████████████░░░░░░░░░░░░░   47.51 % 
-TypeScript               6 hrs               ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
-Bash                     2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
-JSON                     1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-Markdown                 1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+Other                    17 hrs 11 mins      ███████████████░░░░░░░░░░   60.67 % 
+TypeScript               5 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.11 % 
+JSON                     2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
+Markdown                 1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+Bash                     1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 58 mins      ██████████████░░░░░░░░░░░   57.86 % 
-Codex Vscode             6 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   28.98 % 
-Opencode Cli             2 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-OpenCode                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+VS Code                  16 hrs 53 mins      ███████████████░░░░░░░░░░   59.61 % 
+Codex Vscode             6 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
+Opencode Cli             3 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
+OpenCode                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 
 💻 Operating System: 
-Mac                      24 hrs 8 mins       █████████████████████████   100.00 % 
+Mac                      28 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 20 hrs 29 mins (84.89%)
+⏱ AI Coding Time: 24 hrs 49 mins (87.64%)
 
-✍️ 24 lines written by AI, 398 lines written by hand (5.69% AI-written)
+✍️ 21 lines written by AI, 305 lines written by hand (6.44% AI-written)
 
-🔤 11,140,494 Input Tokens, 1,943,761 Output Tokens
+🔤 15,865,725 Input Tokens, 2,880,956 Output Tokens
 
-💵 $959.81 Estimated AI Cost This Week
+💵 $1289.41 Estimated AI Cost This Week
 
-🧠 73 AI Sessions, 308 AI Prompts
+🧠 97 AI Sessions, 390 AI Prompts
 
-GPT                      74 lines            █████████████████████████   100.00 % 
+GPT                      34 lines            █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 5.69% of written lines came from AI
-📄 Detailed Prompter — average 1,131 characters per prompt
+🧑‍💻 Mostly Hands-On — 6.44% of written lines came from AI
+📄 Detailed Prompter — average 831 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 88.38% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 92.38% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 03:10:39 UTC
+ Last Updated on 30/12/2026 03:04:32 UTC
 <!--END_SECTION:waka-->
 
 ---
