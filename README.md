@@ -15,23 +15,23 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 ### 📊 Development Statistics | 开发统计
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C903%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C905%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-500%20hrs%2052%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-504%20hrs%2038%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.02%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.03%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 29.4 kB Used in GitHub's Storage 
+> 📦 36.5 kB Used in GitHub's Storage 
  > 
-> 🏆 819 Contributions in the Year 2026
+> 🏆 837 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 44 Public Repositories 
+> 📜 45 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-Other                    17 hrs 11 mins      ███████████████░░░░░░░░░░   60.67 % 
-TypeScript               5 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.11 % 
-JSON                     2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
-Markdown                 1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-Bash                     1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Other                    17 hrs 25 mins      ███████████████░░░░░░░░░░   61.16 % 
+TypeScript               7 hrs               ██████░░░░░░░░░░░░░░░░░░░   24.60 % 
+JSON                     1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Markdown                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
+Bash                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 53 mins      ███████████████░░░░░░░░░░   59.61 % 
-Codex Vscode             6 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
-Opencode Cli             3 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
-OpenCode                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+VS Code                  16 hrs 42 mins      ███████████████░░░░░░░░░░   58.67 % 
+Codex Vscode             6 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   23.96 % 
+Opencode Cli             4 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
+OpenCode                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 
 💻 Operating System: 
-Mac                      28 hrs 19 mins      █████████████████████████   100.00 % 
+Mac                      28 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 49 mins (87.64%)
+⏱ AI Coding Time: 25 hrs 26 mins (89.32%)
 
-✍️ 21 lines written by AI, 305 lines written by hand (6.44% AI-written)
+✍️ 103 lines written by AI, 222 lines written by hand (31.69% AI-written)
 
-🔤 15,865,725 Input Tokens, 2,880,956 Output Tokens
+🔤 17,133,583 Input Tokens, 3,178,146 Output Tokens
 
-💵 $1289.41 Estimated AI Cost This Week
+💵 $1446.32 Estimated AI Cost This Week
 
-🧠 97 AI Sessions, 390 AI Prompts
+🧠 100 AI Sessions, 414 AI Prompts
 
-GPT                      34 lines            █████████████████████████   100.00 % 
+GPT                      138 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 6.44% of written lines came from AI
-📄 Detailed Prompter — average 831 characters per prompt
+🧑‍💻 Mostly Hands-On — 31.69% of written lines came from AI
+📄 Detailed Prompter — average 917 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 92.38% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 71.84% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 03:04:32 UTC
+ Last Updated on 31/12/2026 03:05:03 UTC
 <!--END_SECTION:waka-->
 
 ---
