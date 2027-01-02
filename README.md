@@ -17,7 +17,7 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C908%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-507%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-507%20hrs%2029%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -25,9 +25,9 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 **🐱 My GitHub Data** 
 
-> 📦 36.6 kB Used in GitHub's Storage 
+> 📦 36.8 kB Used in GitHub's Storage 
  > 
-> 🏆 0 Contributions in the Year 2027
+> 🏆 4 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -39,47 +39,47 @@ I have some works with **JavaScript**, **Node.js** and **Java**, contact me if y
 
 ```text
 💬 Programming Languages: 
-Other                    15 hrs 51 mins      ███████████████░░░░░░░░░░   58.90 % 
-TypeScript               7 hrs               ███████░░░░░░░░░░░░░░░░░░   26.04 % 
-JSON                     1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-Markdown                 1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
-Bash                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Other                    11 hrs 17 mins      ██████████████░░░░░░░░░░░   57.35 % 
+TypeScript               6 hrs 15 mins       ████████░░░░░░░░░░░░░░░░░   31.78 % 
+Markdown                 43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+Bash                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
+JSON                     34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 21 mins      ███████████████░░░░░░░░░░   60.79 % 
-Codex Vscode             5 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
-Opencode Cli             4 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-OpenCode                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+VS Code                  12 hrs 30 mins      ████████████████░░░░░░░░░   63.50 % 
+Codex Vscode             3 hrs 54 mins       █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
+Opencode Cli             3 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
+OpenCode                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 💻 Operating System: 
-Mac                      26 hrs 54 mins      █████████████████████████   100.00 % 
+Mac                      19 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 52 mins (88.7%)
+⏱ AI Coding Time: 17 hrs 14 mins (87.55%)
 
-✍️ 103 lines written by AI, 222 lines written by hand (31.69% AI-written)
+✍️ 103 lines written by AI, 50 lines written by hand (67.32% AI-written)
 
-🔤 17,046,180 Input Tokens, 3,135,670 Output Tokens
+🔤 12,424,993 Input Tokens, 2,448,642 Output Tokens
 
-💵 $1443.29 Estimated AI Cost This Week
+💵 $1188.50 Estimated AI Cost This Week
 
-🧠 96 AI Sessions, 393 AI Prompts
+🧠 76 AI Sessions, 291 AI Prompts
 
 GPT                      138 lines           █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 31.69% of written lines came from AI
-📄 Detailed Prompter — average 871 characters per prompt
+🤖 AI-Driven — 67.32% of written lines came from AI
+📄 Detailed Prompter — average 1,036 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 71.84% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 55.63% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/01/2027 03:07:05 UTC
+ Last Updated on 02/01/2027 09:47:34 UTC
 <!--END_SECTION:waka-->
 
 ---
